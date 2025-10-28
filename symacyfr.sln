@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "symacyfr", "symacyfr\symacyfr.csproj", "{77D6CBB4-2B6F-4321-9CF4-BD0A4FD7D32D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{820B8E6C-EDEE-4CC6-884A-39666C55B61E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77D6CBB4-2B6F-4321-9CF4-BD0A4FD7D32D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77D6CBB4-2B6F-4321-9CF4-BD0A4FD7D32D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77D6CBB4-2B6F-4321-9CF4-BD0A4FD7D32D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77D6CBB4-2B6F-4321-9CF4-BD0A4FD7D32D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{820B8E6C-EDEE-4CC6-884A-39666C55B61E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{820B8E6C-EDEE-4CC6-884A-39666C55B61E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{820B8E6C-EDEE-4CC6-884A-39666C55B61E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{820B8E6C-EDEE-4CC6-884A-39666C55B61E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C59438F-AD9E-4EBA-960D-1F467569E7CD}
+	EndGlobalSection
+EndGlobal
